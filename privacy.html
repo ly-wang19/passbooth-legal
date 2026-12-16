@@ -1,27 +1,58 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy — PassBooth</title><style>
-:root { color-scheme: light dark; }
-body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Helvetica, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; color: #1d1d1f; background: #fbfbfd; }
-@media (prefers-color-scheme: dark) { body { color: #f5f5f7; background: #111113; } .card { background: #1c1c1e !important; border-color: #2c2c2e !important; } a { color: #5ac8fa !important; } }
-h1 { font-size: 2rem; margin-bottom: 0.25rem; }
-h2 { font-size: 1.25rem; margin-top: 1.8rem; }
-.meta { color: #86868b; font-size: 0.92rem; margin-bottom: 1.5rem; }
-.card { background: #ffffff; border: 1px solid #e5e5ea; border-radius: 16px; padding: 24px; margin: 20px 0; }
-nav a { margin-right: 16px; color: #0066cc; text-decoration: none; font-weight: 600; }
-a { color: #0066cc; }
-</style></head><body>
-<nav><a href="./index.html">PassBooth</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./support.html">Support</a></nav>
-<h1>Privacy Policy</h1>
-<p class="meta">Effective Date: December 6, 2026 &middot; App: PassBooth: Passport ID Photo</p>
-<div class="card">
-  <h2>1. Summary: We Do Not Collect Your Personal Data</h2>
-  <p><strong>PassBooth</strong> is engineered to operate <strong>100% locally on your device</strong>. We do not operate external user databases, require account registration, or collect, transmit, rent, or sell any personal data, photos, audio, health metrics, schedules, or usage analytics.</p>
-  <h2>2. Device Permissions</h2>
-  <p>Depending on the features you choose to use inside PassBooth, iOS may request standard system permissions (such as Camera, Microphone, Speech Recognition, Photo Library, Motion/Pedometer, Local Notifications, or Calendar). All processing happens strictly on your iPhone using native Apple frameworks, and data remains under your control in local app storage.</p>
-  <h2>3. In-App Purchases &amp; Subscriptions</h2>
-  <p>All payments, free trials, subscriptions, and Lifetime unlocks are processed directly by Apple via StoreKit 2. We never receive or store your credit card or billing details.</p>
-  <h2>4. Data Deletion</h2>
-  <p>Because all records live locally on your device, you can clear your data at any time from within PassBooth's Settings screen or by uninstalling the app.</p>
-  <h2>5. Contact Us</h2>
-  <p>If you have any privacy questions, contact developer Teng Liu at <a href="mailto:ly.wang19@outlook.com">ly.wang19@outlook.com</a>.</p>
-</div>
-</body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PassBooth Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { max-width: 44rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.65; }
+    h1, h2 { line-height: 1.2; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>PassBooth Privacy Policy</h1>
+    <p>Effective December 15, 2026</p>
+
+    <h2>Photos and biometric processing</h2>
+    <p>PassBooth processes your portraits on your iPhone. Face landmarks, framing and
+      background removal, photo checks, and print layouts are computed on the device.
+      PassBooth does not send photos, face measurements, or Family Vault profiles to
+      its servers. The Family Vault stores profiles locally. If you choose to share,
+      save, or print an image, it goes to the destination you select in iOS.</p>
+
+    <h2>Remote paywall configuration</h2>
+    <p>PassBooth requests paywall configuration from <strong>suishiai.com</strong>.
+      The request contains the app name, app version, and a random experiment bucket
+      from 0 to 99, shared by many installations. The bucket is saved on the device
+      and is never included in analytics. Downloaded marketing copy can appear in
+      the English interface. The app uses cached configuration or its built-in copy
+      when the service is unavailable.</p>
+
+    <h2>Anonymous Product Interaction analytics</h2>
+    <p>PassBooth sends anonymous interaction events to <strong>suishiai.com</strong>
+      for aggregate counts. These describe app opens, onboarding completions, paywall
+      and exit recovery views, trial starts, and successful purchases. An event
+      contains only the app name, event name, app version, experiment ID, experiment
+      variant, and the app entry point that prompted the event. Payloads contain
+      zero personally identifiable information. They contain no user or device ID,
+      session identifier, advertising ID, country, document selection, or transaction
+      details. Analytics are used to measure how the app is used and are not linked
+      to an identity or used for tracking across apps or websites. The server receives
+      the network address needed to deliver an HTTPS response. The network address
+      is not an analytics payload field.</p>
+
+    <h2>Payments, permissions, and reminders</h2>
+    <p>Apple handles subscriptions, payments, and purchase restoration through the
+      App Store. PassBooth uses StoreKit to determine access and does not receive
+      your payment credentials. Camera and photo access support the photo actions you
+      choose. With your permission, PassBooth can schedule a local trial and photo
+      preparation reminder. You can manage these permissions in iOS Settings.</p>
+
+    <h2>Questions</h2>
+    <p>Use the <a href="https://ly-wang19.github.io/passbooth-legal/support.html">PassBooth support page</a>
+      to contact us about privacy or using the app.</p>
+  </main>
+</body>
+</html>
