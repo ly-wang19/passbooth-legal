@@ -23,23 +23,23 @@
       save, or print an image, it goes to the destination you select in iOS.</p>
 
     <h2>Remote paywall configuration</h2>
-    <p>PassBooth requests paywall configuration from <strong>suishiai.com</strong>.
-      The request contains the app name, app version, and a random experiment bucket
-      from 0 to 99, shared by many installations. The bucket is saved on the device
-      and is never included in analytics. Downloaded marketing copy can appear in
-      the English interface. The app uses cached configuration or its built-in copy
+    <p>PassBooth requests paywall and funnel configuration from <strong>suishiai.com</strong>.
+      Configuration requests use the app name and a randomly assigned experiment bucket
+      shared by many installations. The bucket is stored on the device. Requests can
+      also include the app version or active experiment variant. Downloaded paywall
+      copy can appear in English. The app uses cached configuration or built-in copy
       when the service is unavailable.</p>
 
     <h2>Anonymous Product Interaction analytics</h2>
     <p>PassBooth sends anonymous interaction events to <strong>suishiai.com</strong>
-      for aggregate counts. These describe app opens, onboarding completions, paywall
-      and exit recovery views, trial starts, and successful purchases. An event
-      contains only the app name, event name, app version, experiment ID, experiment
-      variant, and the app entry point that prompted the event. Payloads contain
-      zero personally identifiable information. They contain no user or device ID,
-      session identifier, advertising ID, country, document selection, or transaction
-      details. Analytics are used to measure how the app is used and are not linked
-      to an identity or used for tracking across apps or websites. The server receives
+      for aggregate counts. Events cover app opens, setup completion, preview and
+      paywall views, trial taps and starts, exit recovery views, and verified purchases.
+      Depending on the event, the payload can include app and version, event and step,
+      experiment and variant, entry point, app locale, distribution environment, and
+      a random token generated for the current app session. The token is not reused
+      across launches. Events contain no account or device identifiers, photo data,
+      document selections, or transaction details. Analytics measure app usage and
+      are not used for tracking across apps or websites. The server receives
       the network address needed to deliver an HTTPS response. The network address
       is not an analytics payload field.</p>
 
